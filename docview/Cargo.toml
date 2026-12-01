@@ -1,0 +1,12 @@
+[package]
+name = "docview"
+version = "0.1.0"
+edition = "2021"
+description = "Read-only text viewer with search for PDF and DOCX documents"
+
+[dependencies]
+clap = { version = "4.6.10", features = ["derive"] }
+docx-rs = "0.4.22"
+eframe = "0.37.0"
+pdf-extract = "0.12.1"
+rfd = "0.18.0"
