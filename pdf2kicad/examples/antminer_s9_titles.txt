@@ -1,0 +1,16 @@
+# AntMiner S9 control board (XC7010) - sheet titles, one per line
+Boot Mode Select
+BANK 0
+BANK 500
+BANK 501
+BANK 502
+PL BANK 34/35
+XC7Z010 Power
+GND / NC
+DDR3 Memory
+NAND Flash
+Micro SD / UART
+Ethernet
+LED / Fan / Header
+Power Input
+Power Regulators
