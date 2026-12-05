@@ -2,11 +2,14 @@
 name = "docview"
 version = "0.1.0"
 edition = "2021"
-description = "Read-only text viewer with search for PDF and DOCX documents"
+description = "Read-only viewer with search and high-DPI PDF page rendering for PDF and DOCX documents"
 
 [dependencies]
 clap = { version = "4.6.10", features = ["derive"] }
 docx-rs = "0.4.22"
 eframe = "0.37.0"
+image = { version = "0.25", default-features = false, features = ["jpeg"] }
+lopdf = { version = "0.42.0", default-features = false, features = ["embed_image"] }
 pdf-extract = "0.12.1"
+pdf-render = "1.2.0"
 rfd = "0.18.0"
